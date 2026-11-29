@@ -505,6 +505,7 @@
 | [0778-swim-in-rising-water](https://github.com/animesh68/LarpingDSA/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/animesh68/LarpingDSA/tree/master/0785-is-graph-bipartite) |
 | [1631-path-with-minimum-effort](https://github.com/animesh68/LarpingDSA/tree/master/1631-path-with-minimum-effort) |
+| [2076-process-restricted-friend-requests](https://github.com/animesh68/LarpingDSA/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
 | ------- |
@@ -512,6 +513,7 @@
 | [0743-network-delay-time](https://github.com/animesh68/LarpingDSA/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/animesh68/LarpingDSA/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/animesh68/LarpingDSA/tree/master/0787-cheapest-flights-within-k-stops) |
+| [2076-process-restricted-friend-requests](https://github.com/animesh68/LarpingDSA/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Coloring
 |  |
 | ------- |
