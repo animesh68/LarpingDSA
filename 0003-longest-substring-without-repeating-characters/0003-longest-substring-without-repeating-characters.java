@@ -5,6 +5,7 @@ class Solution {
         int high = 0;
         int maxlen = 0;
         HashMap<Character,Integer> map = new HashMap<>();
+
         while(high<n){
             char ch = s.charAt(high);
             map.put(ch,map.getOrDefault(ch,0)+1);
