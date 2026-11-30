@@ -1,7 +1,7 @@
 class Solution {
-    private int[] parent;
+    public int[] parent;
 
-    private int find(int i) {
+    int find(int i) {
         if (parent[i] == i) {
             return i;
         }
