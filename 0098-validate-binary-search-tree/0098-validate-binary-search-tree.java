@@ -16,18 +16,18 @@
 class Solution {
     TreeNode prev = null;
     boolean res = true;
+
     public boolean isValidBST(TreeNode root) {
         isValid(root);
         return res;
     }
+
     public void isValid(TreeNode root){
         if(root==null) return;
         isValid(root.left);
-        if(prev==null) prev = root;
+        if(prev==null) prev=root;
         else{
-            if(root.val<=prev.val){
-                res = false;
-            }
+            if(root.val<=prev.val) res = false;
             prev = root;
         }
         isValid(root.right);
