@@ -1,23 +1,43 @@
+
 class Solution {
+
+    Integer[][] memo;
+    int offset;
+
     public int findTargetSumWays(int[] nums, int target) {
-        return solve(nums,target,0,0);
+
+        int totalSum = 0;
+
+        for(int i=0; i<nums.length; i++) {
+            totalSum += nums[i];
+        }
+
+        offset = totalSum;
+
+        memo = new Integer[nums.length][2 * totalSum + 1];
+
+        return solve(nums, 0, 0, target);
     }
 
-    HashMap<String, Integer> dp = new HashMap<>();
+    public int solve(int[] nums, int index, int sum, int target) {
 
-    public int solve(int[] nums, int target, int idx, int sum){
-        if(idx == nums.length){
-            if(sum==target) return 1;
+        if(index == nums.length) {
+            if(sum == target) return 1;
             return 0;
         }
-        String key = idx + "," + sum;
 
-        if(dp.containsKey(key)) {
-            return dp.get(key);
+        if(memo[index][sum + offset] != null) {
+            return memo[index][sum + offset];
         }
-        int add = solve(nums,target,idx+1,sum+nums[idx]);
-        int sub = solve(nums,target,idx+1,sum-nums[idx]);
-        dp.put(key,add+sub);
-        return add+sub;
+
+        int add = solve(nums, index + 1,
+                        sum + nums[index], target);
+
+        int subtract = solve(nums, index + 1,
+                             sum - nums[index], target);
+
+        memo[index][sum + offset] = add + subtract;
+
+        return memo[index][sum + offset];
     }
 }
