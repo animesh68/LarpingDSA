@@ -47,6 +47,7 @@
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/animesh68/LarpingDSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/animesh68/LarpingDSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/animesh68/LarpingDSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0494-target-sum](https://github.com/animesh68/LarpingDSA/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/animesh68/LarpingDSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/animesh68/LarpingDSA/tree/master/0503-next-greater-element-ii) |
 | [0525-contiguous-array](https://github.com/animesh68/LarpingDSA/tree/master/0525-contiguous-array) |
@@ -345,6 +346,7 @@
 | [0198-house-robber](https://github.com/animesh68/LarpingDSA/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/animesh68/LarpingDSA/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/animesh68/LarpingDSA/tree/master/0322-coin-change) |
+| [0494-target-sum](https://github.com/animesh68/LarpingDSA/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/animesh68/LarpingDSA/tree/master/0509-fibonacci-number) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/animesh68/LarpingDSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0918-maximum-sum-circular-subarray](https://github.com/animesh68/LarpingDSA/tree/master/0918-maximum-sum-circular-subarray) |
@@ -373,6 +375,7 @@
 | [0022-generate-parentheses](https://github.com/animesh68/LarpingDSA/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/animesh68/LarpingDSA/tree/master/0039-combination-sum) |
 | [0113-path-sum-ii](https://github.com/animesh68/LarpingDSA/tree/master/0113-path-sum-ii) |
+| [0494-target-sum](https://github.com/animesh68/LarpingDSA/tree/master/0494-target-sum) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -614,6 +617,7 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/animesh68/LarpingDSA/tree/master/0322-coin-change) |
+| [0494-target-sum](https://github.com/animesh68/LarpingDSA/tree/master/0494-target-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -622,4 +626,8 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/animesh68/LarpingDSA/tree/master/0239-sliding-window-maximum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/animesh68/LarpingDSA/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
