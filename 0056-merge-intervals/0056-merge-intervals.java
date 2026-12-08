@@ -4,7 +4,9 @@ class Solution {
         List<int[]> res = new ArrayList<>();
         int start = intervals[0][0];
         int end = intervals[0][1];
-        for(int i=1;i<intervals.length;i++){
+        int n = intervals.length;
+
+        for(int i=1;i<n;i++){
             int start2 = intervals[i][0];
             int end2 = intervals[i][1];
 
