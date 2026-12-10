@@ -6,6 +6,6 @@ class Solution {
             reach = Math.max(reach,i+nums[i]);
             if(reach>=nums.length-1) return true;
         }
-        return true;
+        return false;
     }
 }
