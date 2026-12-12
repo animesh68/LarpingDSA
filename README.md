@@ -71,6 +71,7 @@
 | [1552-magnetic-force-between-two-balls](https://github.com/animesh68/LarpingDSA/tree/master/1552-magnetic-force-between-two-balls) |
 | [1631-path-with-minimum-effort](https://github.com/animesh68/LarpingDSA/tree/master/1631-path-with-minimum-effort) |
 | [1710-maximum-units-on-a-truck](https://github.com/animesh68/LarpingDSA/tree/master/1710-maximum-units-on-a-truck) |
+| [2295-replace-elements-in-an-array](https://github.com/animesh68/LarpingDSA/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/animesh68/LarpingDSA/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/animesh68/LarpingDSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/animesh68/LarpingDSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -123,6 +124,7 @@
 | [0904-fruit-into-baskets](https://github.com/animesh68/LarpingDSA/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/animesh68/LarpingDSA/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1189-maximum-number-of-balloons](https://github.com/animesh68/LarpingDSA/tree/master/1189-maximum-number-of-balloons) |
+| [2295-replace-elements-in-an-array](https://github.com/animesh68/LarpingDSA/tree/master/2295-replace-elements-in-an-array) |
 ## String
 |  |
 | ------- |
@@ -304,6 +306,7 @@
 ## Simulation
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/animesh68/LarpingDSA/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/animesh68/LarpingDSA/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Heap (Priority Queue)
 |  |
