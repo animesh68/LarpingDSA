@@ -71,6 +71,7 @@
 | [1631-path-with-minimum-effort](https://github.com/animesh68/LarpingDSA/tree/master/1631-path-with-minimum-effort) |
 | [1710-maximum-units-on-a-truck](https://github.com/animesh68/LarpingDSA/tree/master/1710-maximum-units-on-a-truck) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/animesh68/LarpingDSA/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/animesh68/LarpingDSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/animesh68/LarpingDSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Stack
 |  |
@@ -151,6 +152,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/animesh68/LarpingDSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0409-longest-palindrome](https://github.com/animesh68/LarpingDSA/tree/master/0409-longest-palindrome) |
 | [1710-maximum-units-on-a-truck](https://github.com/animesh68/LarpingDSA/tree/master/1710-maximum-units-on-a-truck) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/animesh68/LarpingDSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/animesh68/LarpingDSA/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Queue
 |  |
@@ -283,6 +285,7 @@
 | [0973-k-closest-points-to-origin](https://github.com/animesh68/LarpingDSA/tree/master/0973-k-closest-points-to-origin) |
 | [1552-magnetic-force-between-two-balls](https://github.com/animesh68/LarpingDSA/tree/master/1552-magnetic-force-between-two-balls) |
 | [1710-maximum-units-on-a-truck](https://github.com/animesh68/LarpingDSA/tree/master/1710-maximum-units-on-a-truck) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/animesh68/LarpingDSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -335,6 +338,7 @@
 | [0973-k-closest-points-to-origin](https://github.com/animesh68/LarpingDSA/tree/master/0973-k-closest-points-to-origin) |
 | [2235-add-two-integers](https://github.com/animesh68/LarpingDSA/tree/master/2235-add-two-integers) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/animesh68/LarpingDSA/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/animesh68/LarpingDSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/animesh68/LarpingDSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/animesh68/LarpingDSA/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3870-count-commas-in-range](https://github.com/animesh68/LarpingDSA/tree/master/3870-count-commas-in-range) |
