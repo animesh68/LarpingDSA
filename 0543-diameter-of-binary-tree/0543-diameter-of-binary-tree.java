@@ -16,16 +16,19 @@
 class Solution {
     int res = 0;
     public int diameterOfBinaryTree(TreeNode root) {
-        if(root==null) return 0;
-        int z = bounce(root,0);
+        if(root == null) return 0;
+        diameter(root);
         return res;
     }
-    public int bounce(TreeNode root, int sum){
+    public int diameter(TreeNode root){
         if(root==null) return 0;
-        int x = bounce(root.left,sum);
-        int y = bounce(root.right,sum);
-        sum = x+y;
+
+        int x = diameter(root.left);
+        int y = diameter(root.right);
+
+        int sum = x+y;
         res = Math.max(res,sum);
+
         return 1 + Math.max(x,y);
     }
 }
