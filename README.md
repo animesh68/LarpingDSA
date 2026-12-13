@@ -149,6 +149,7 @@
 | [1189-maximum-number-of-balloons](https://github.com/animesh68/LarpingDSA/tree/master/1189-maximum-number-of-balloons) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/animesh68/LarpingDSA/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/animesh68/LarpingDSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1844-replace-all-digits-with-characters](https://github.com/animesh68/LarpingDSA/tree/master/1844-replace-all-digits-with-characters) |
 ## Greedy
 |  |
 | ------- |
