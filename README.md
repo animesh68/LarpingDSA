@@ -72,6 +72,7 @@
 | [1552-magnetic-force-between-two-balls](https://github.com/animesh68/LarpingDSA/tree/master/1552-magnetic-force-between-two-balls) |
 | [1631-path-with-minimum-effort](https://github.com/animesh68/LarpingDSA/tree/master/1631-path-with-minimum-effort) |
 | [1710-maximum-units-on-a-truck](https://github.com/animesh68/LarpingDSA/tree/master/1710-maximum-units-on-a-truck) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/animesh68/LarpingDSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/animesh68/LarpingDSA/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/animesh68/LarpingDSA/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/animesh68/LarpingDSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -261,6 +262,7 @@
 | [0778-swim-in-rising-water](https://github.com/animesh68/LarpingDSA/tree/master/0778-swim-in-rising-water) |
 | [0994-rotting-oranges](https://github.com/animesh68/LarpingDSA/tree/master/0994-rotting-oranges) |
 | [1631-path-with-minimum-effort](https://github.com/animesh68/LarpingDSA/tree/master/1631-path-with-minimum-effort) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/animesh68/LarpingDSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Sliding Window
 |  |
 | ------- |
@@ -375,6 +377,7 @@
 | [0787-cheapest-flights-within-k-stops](https://github.com/animesh68/LarpingDSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0918-maximum-sum-circular-subarray](https://github.com/animesh68/LarpingDSA/tree/master/0918-maximum-sum-circular-subarray) |
 | [1143-longest-common-subsequence](https://github.com/animesh68/LarpingDSA/tree/master/1143-longest-common-subsequence) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/animesh68/LarpingDSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Bucket Sort
 |  |
 | ------- |
