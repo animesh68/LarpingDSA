@@ -4,25 +4,27 @@ class Solution {
         ArrayList<Integer> temp = new ArrayList<>();
         boolean[] used = new boolean[nums.length];
 
+        Arrays.sort(nums);
         solve(nums, ans, temp, used);
         return ans;
     }
     public void solve(int[] nums, List<List<Integer>> ans, ArrayList<Integer> temp, boolean[] used){
-        if(temp.size() == nums.length && !ans.contains(temp)){
+        if(temp.size() == nums.length){
             ans.add(new ArrayList<>(temp));
             return;
         }
 
         for(int i=0;i<nums.length;i++){
-            if(used[i]==false){
-                temp.add(nums[i]);
-                used[i] = true;
+            if(used[i]) continue;
+            if(i>0 && nums[i]==nums[i-1] && !used[i-1]) continue;
 
-                solve(nums,ans,temp,used);
+            temp.add(nums[i]);
+            used[i] = true;
 
-                temp.remove(temp.size()-1);
-                used[i] = false;
-            }
+            solve(nums,ans,temp,used);
+
+            temp.remove(temp.size()-1);
+            used[i] = false;
         }
     }
 }
