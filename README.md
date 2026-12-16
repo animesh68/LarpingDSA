@@ -343,6 +343,7 @@
 | [0050-powx-n](https://github.com/animesh68/LarpingDSA/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/animesh68/LarpingDSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/animesh68/LarpingDSA/tree/master/0070-climbing-stairs) |
+| [0263-ugly-number](https://github.com/animesh68/LarpingDSA/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/animesh68/LarpingDSA/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/animesh68/LarpingDSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/animesh68/LarpingDSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
