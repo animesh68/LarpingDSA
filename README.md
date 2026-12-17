@@ -444,6 +444,7 @@
 | [0700-search-in-a-binary-search-tree](https://github.com/animesh68/LarpingDSA/tree/master/0700-search-in-a-binary-search-tree) |
 | [0872-leaf-similar-trees](https://github.com/animesh68/LarpingDSA/tree/master/0872-leaf-similar-trees) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/animesh68/LarpingDSA/tree/master/0958-check-completeness-of-a-binary-tree) |
+| [2265-count-nodes-equal-to-average-of-subtree](https://github.com/animesh68/LarpingDSA/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -473,6 +474,7 @@
 | [0787-cheapest-flights-within-k-stops](https://github.com/animesh68/LarpingDSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0872-leaf-similar-trees](https://github.com/animesh68/LarpingDSA/tree/master/0872-leaf-similar-trees) |
 | [1631-path-with-minimum-effort](https://github.com/animesh68/LarpingDSA/tree/master/1631-path-with-minimum-effort) |
+| [2265-count-nodes-equal-to-average-of-subtree](https://github.com/animesh68/LarpingDSA/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -499,6 +501,7 @@
 | [0700-search-in-a-binary-search-tree](https://github.com/animesh68/LarpingDSA/tree/master/0700-search-in-a-binary-search-tree) |
 | [0872-leaf-similar-trees](https://github.com/animesh68/LarpingDSA/tree/master/0872-leaf-similar-trees) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/animesh68/LarpingDSA/tree/master/0958-check-completeness-of-a-binary-tree) |
+| [2265-count-nodes-equal-to-average-of-subtree](https://github.com/animesh68/LarpingDSA/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Breadth-First Search
 |  |
 | ------- |
