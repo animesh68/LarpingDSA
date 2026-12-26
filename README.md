@@ -352,6 +352,7 @@
 | [0070-climbing-stairs](https://github.com/animesh68/LarpingDSA/tree/master/0070-climbing-stairs) |
 | [0263-ugly-number](https://github.com/animesh68/LarpingDSA/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/animesh68/LarpingDSA/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/animesh68/LarpingDSA/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/animesh68/LarpingDSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/animesh68/LarpingDSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/animesh68/LarpingDSA/tree/master/0509-fibonacci-number) |
@@ -674,4 +675,8 @@
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/animesh68/LarpingDSA/tree/master/0494-target-sum) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/animesh68/LarpingDSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
