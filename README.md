@@ -356,6 +356,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/animesh68/LarpingDSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/animesh68/LarpingDSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/animesh68/LarpingDSA/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/animesh68/LarpingDSA/tree/master/0672-bulb-switcher-ii) |
 | [0973-k-closest-points-to-origin](https://github.com/animesh68/LarpingDSA/tree/master/0973-k-closest-points-to-origin) |
 | [2235-add-two-integers](https://github.com/animesh68/LarpingDSA/tree/master/2235-add-two-integers) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/animesh68/LarpingDSA/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -471,6 +472,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/animesh68/LarpingDSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/animesh68/LarpingDSA/tree/master/0543-diameter-of-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/animesh68/LarpingDSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/animesh68/LarpingDSA/tree/master/0672-bulb-switcher-ii) |
 | [0743-network-delay-time](https://github.com/animesh68/LarpingDSA/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/animesh68/LarpingDSA/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/animesh68/LarpingDSA/tree/master/0785-is-graph-bipartite) |
@@ -522,6 +524,7 @@
 | [0226-invert-binary-tree](https://github.com/animesh68/LarpingDSA/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/animesh68/LarpingDSA/tree/master/0322-coin-change) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/animesh68/LarpingDSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/animesh68/LarpingDSA/tree/master/0672-bulb-switcher-ii) |
 | [0743-network-delay-time](https://github.com/animesh68/LarpingDSA/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/animesh68/LarpingDSA/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/animesh68/LarpingDSA/tree/master/0785-is-graph-bipartite) |
@@ -629,6 +632,7 @@
 | [0137-single-number-ii](https://github.com/animesh68/LarpingDSA/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/animesh68/LarpingDSA/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/animesh68/LarpingDSA/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/animesh68/LarpingDSA/tree/master/0672-bulb-switcher-ii) |
 ## Database
 |  |
 | ------- |
