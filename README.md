@@ -156,6 +156,7 @@
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/animesh68/LarpingDSA/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/animesh68/LarpingDSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/animesh68/LarpingDSA/tree/master/1844-replace-all-digits-with-characters) |
+| [3894-traffic-signal-color](https://github.com/animesh68/LarpingDSA/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -324,6 +325,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/animesh68/LarpingDSA/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/animesh68/LarpingDSA/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3842-toggle-light-bulbs](https://github.com/animesh68/LarpingDSA/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/animesh68/LarpingDSA/tree/master/3894-traffic-signal-color) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -369,6 +371,7 @@
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/animesh68/LarpingDSA/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3870-count-commas-in-range](https://github.com/animesh68/LarpingDSA/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/animesh68/LarpingDSA/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/animesh68/LarpingDSA/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
