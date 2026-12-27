@@ -132,6 +132,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/animesh68/LarpingDSA/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1189-maximum-number-of-balloons](https://github.com/animesh68/LarpingDSA/tree/master/1189-maximum-number-of-balloons) |
 | [2295-replace-elements-in-an-array](https://github.com/animesh68/LarpingDSA/tree/master/2295-replace-elements-in-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/animesh68/LarpingDSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/animesh68/LarpingDSA/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
@@ -156,6 +157,7 @@
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/animesh68/LarpingDSA/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/animesh68/LarpingDSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/animesh68/LarpingDSA/tree/master/1844-replace-all-digits-with-characters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/animesh68/LarpingDSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/animesh68/LarpingDSA/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
@@ -166,6 +168,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/animesh68/LarpingDSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0409-longest-palindrome](https://github.com/animesh68/LarpingDSA/tree/master/0409-longest-palindrome) |
 | [1710-maximum-units-on-a-truck](https://github.com/animesh68/LarpingDSA/tree/master/1710-maximum-units-on-a-truck) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/animesh68/LarpingDSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/animesh68/LarpingDSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/animesh68/LarpingDSA/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Queue
@@ -182,6 +185,7 @@
 | [0383-ransom-note](https://github.com/animesh68/LarpingDSA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/animesh68/LarpingDSA/tree/master/0387-first-unique-character-in-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/animesh68/LarpingDSA/tree/master/1189-maximum-number-of-balloons) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/animesh68/LarpingDSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Linked List
 |  |
 | ------- |
@@ -304,6 +308,7 @@
 | [0973-k-closest-points-to-origin](https://github.com/animesh68/LarpingDSA/tree/master/0973-k-closest-points-to-origin) |
 | [1552-magnetic-force-between-two-balls](https://github.com/animesh68/LarpingDSA/tree/master/1552-magnetic-force-between-two-balls) |
 | [1710-maximum-units-on-a-truck](https://github.com/animesh68/LarpingDSA/tree/master/1710-maximum-units-on-a-truck) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/animesh68/LarpingDSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/animesh68/LarpingDSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/animesh68/LarpingDSA/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
